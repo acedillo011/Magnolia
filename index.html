@@ -1,0 +1,102 @@
+<!--================================================-->
+<!--=============Alexa Cedillo Sánchez==============-->
+<!--===============ENTREGABLE 4 Y 5 ================-->
+<!--================================================-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!--Meta data-->
+    <meta charset="UTF-8">
+    <meta name="description" content="Este desarrollo web contiene un carrito de compras para una florería">
+    <meta name="author" content="Alexa Cedillo Sánchez">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Título de página-->
+    <title>Florería | Magnolia</title>
+
+    <!--Enlaces para tipografías-->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <!--Enlace a hoja de estilos CSS-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!--===============INICIO DEL BODY===============-->
+<body>
+
+    <!--Encabezado y navegación principal-->
+    <header class="site-header" id="inicio">
+
+        <a class="site-logo" href="#inicio" aria-label="Ir al inicio">
+            MAGNOLIA
+        </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a class="main-nav__link" href="#inicio">Inicio</a>
+            <a class="main-nav__link" href="#arreglos">Arreglos florales</a>
+            <a class="main-nav__link" href="#floreros">Floreros</a>
+            <a class="main-nav__link" href="#bouquets">Bouquets</a>
+        </nav>
+
+        <!--Botón del menú para pantallas pequeñas-->
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+            <span class="menu-toggle__line"></span>
+            <span class="menu-toggle__line"></span>
+        </button>
+
+    </header>
+
+    <!--Menú desplegable móvil-->
+    <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
+        <a href="#inicio">Inicio</a>
+        <a href="#arreglos">Arreglos florales</a>
+        <a href="#floreros">Floreros</a>
+        <a href="#bouquets">Bouquets</a>
+    </nav>
+    <!--SECCIÓN PRINCIPAL-->
+
+    <!-- HERO VA A SER UN CARRUSEL DE IMÁGENES-->
+    <main id="inicio">
+    <!--INICIO DE LA SECCIÓN DEL CARRUSEL-->
+        <section id="lanzamientos" class="carousel-section container">
+      <h2>Florería Magnolia</h2>
+
+
+    <!--IMAGEN 1 CARRUSEL-->
+
+      <div class="carousel" id="carousel">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="carousel-slide">
+            <img src="img/hero1.jpeg" alt="Bouquets de Magnolia florería ">
+            <p class="carousel-caption">             BOUQUETS MAGNOLIA            </p>
+          </div>
+
+    <!--IMAGEN 2 CARRUSEL-->
+          <div class="carousel-slide">
+            <img src="img/hero2.jpeg" alt="Floreros y accesorios de Magnolia">
+            <p class="carousel-caption">            FLOREROS Y ACCESORIOS           </p>
+          </div>
+
+    <!--IMAGEN 3 CARRUSEL-->
+          <div class="carousel-slide">
+            <img src="img/hero3.jpeg" alt="Tienda de Magnolia florería">
+            <p class="carousel-caption">            TIENDA MAGNOLIA           </p>
+          </div>
+
+
+    
+
+
+        <button class="carousel-btn prev" id="carouselPrev" aria-label="Anterior">&#10094;</button>
+        <button class="carousel-btn next" id="carouselNext" aria-label="Siguiente">&#10095;</button>
+
+
+        <div class="carousel-dots" id="carouselDots"></div>
+     
+    </section>
+
+
+    </main>
+<script src="js/script.js"></script>
+</body>
+</html>
