@@ -34,9 +34,9 @@
 
         <nav class="main-nav" aria-label="Navegación principal">
             <a class="main-nav__link" href="#inicio">Inicio</a>
-            <a class="main-nav__link" href="#arreglos">Arreglos florales</a>
-            <a class="main-nav__link" href="#floreros">Floreros</a>
-            <a class="main-nav__link" href="#contacto">Bouquets</a>
+            <a class="main-nav__link" href="#catalogo">Catálogo</a>
+            <a class="main-nav__link" href="#promociones">Promociones</a>
+            <a class="main-nav__link" href="#contacto">Contacto</a>
         </nav>
 
         <!--Botón del menú para pantallas pequeñas-->
@@ -50,9 +50,9 @@
     <!--Menú desplegable móvil-->
     <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
         <a href="#inicio">Inicio</a>
-        <a href="#arreglos">Arreglos florales</a>
-        <a href="#floreros">Floreros</a>
-        <a href="#bouquets">Bouquets</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#promociones">Promociones</a>
+        <a href="#contacto">Contacto</a>
     </nav>
     <!--SECCIÓN PRINCIPAL-->
 
@@ -96,6 +96,48 @@
      
     </section>
 
+<!--SECCIÓN DE LOS PRODUCTOS-->
+<section id="catalogo" class="catalogo-magnolia">
+  <div class="container">
+        <div class="section-catalogo-magnolia">
+      
+          <h2>Cátalogo</h2>
+          <p >Elige un detalle especial y hazlo único.</p>
+        </div>
+
+<!--CONTAINER DE LOS PRODUCTOS-->
+
+<div class="category-bar" role="tablist" aria-label="Categorías de productos">
+
+    <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
+        <i class="fa-solid fa-table-cells-large" aria-hidden="true"></i> Todos
+    </button>
+
+    <button class="category-pill" type="button" data-category="bouquets" role="tab" aria-selected="false">
+        <i class="fa-solid fa-spa" aria-hidden="true"></i> Bouquets
+    </button>
+
+    <button class="category-pill" type="button" data-category="arreglos" role="tab" aria-selected="false">
+        <i class="fa-solid fa-heart" aria-hidden="true"></i> Arreglos florales
+    </button>
+
+    <button class="category-pill" type="button" data-category="floreros" role="tab" aria-selected="false">
+        <i class="fa-solid fa-jar" aria-hidden="true"></i> Floreros &amp; Accesorios
+    </button>
+
+</div>
+
+
+</section>
+
+
+
+<!--CARRITO DE COMPRAS-->
+
+<!--PROMOCIONES-->
+
+<!--FOTOS DE COMO INICIAMOS Y COMO VAMOS-->
+
 
     </main>
 
@@ -129,6 +171,7 @@
      
     </div>
   </div>
+  <!--copy right-->
    <div class="footer-bottom">
       <div class="container">&copy; <span id="anio"></span> MAGNOLIA</div>
     </div>
